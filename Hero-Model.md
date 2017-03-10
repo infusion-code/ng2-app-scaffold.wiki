@@ -34,10 +34,15 @@ You can construct a new Hero model instance using the its constructor:
 The following example implements a simple ng2 component using the Hero model to display the users name and email:
 
 ```
+    import { Component } from '@angular/core';
+    import { Hero } from 'ng2-app-scaffold';
     @Component({
         selector: 'app',
         template: `
-        
+           <div class="user">
+               <div><span class="label">Name: </span>{{hero.Name}}</div>
+               <div><span class="label">Name: </span>{{hero.Email}}</div>
+           </div>
         `
     })
     export class User{
