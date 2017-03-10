@@ -35,24 +35,25 @@ You can construct a new NavNode model instance using its constructor:
 The following example implements a simple ng2 component using the NavNode model to render a navigation link:
 
 ```
-    import { Component } from '@angular/core';
-    import { NavNode} from 'ng2-app-scaffold';
-    @Component({
-        selector: 'navnode',
-        template: `
-           <div class="navnode">
-              <a [routerLink]="[node.Url]" id="{{node.Id}}">
-                 <span class="icon fa {{node.FAIcon}}"></span><span class="title">{{node.Title}}</span>
-              </a>
-           </div>
-        `
-    })
-    export class Nav{
-        node:NavNode;
-        constructor(){
-            this.node = new NavNode(
-                'Navigate',
-                '/home',
-                'navNode_1');
-    }  
+import { Component } from '@angular/core';
+import { NavNode} from 'ng2-app-scaffold';
+@Component({
+    selector: 'navnode',
+    template: `
+       <div class="navnode">
+          <a [routerLink]="[node.Url]" id="{{node.Id}}">
+             <span class="icon fa {{node.FAIcon}}"></span><span class="title">{{node.Title}}</span>
+          </a>
+       </div>
+    `
+})
+export class Nav{
+    node:NavNode;
+    constructor(){
+        this.node = new NavNode(
+            'Navigate',
+            '/home',
+            'navNode_1');
+    }
+}  
 ```
