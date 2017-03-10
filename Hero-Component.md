@@ -3,7 +3,7 @@
 The Hero Component provides a badge in the top level navigation from which user-centric actions can be performed. The image below illustrates the Hero Component in its badge state and in its expanded state.  
 
 ![Hero Component Badge](../blob/master/assets/HeroComponentBadge.png) 
-![Hero Component Expanded](../blob/master/assets/HeroComponentExpanded.png)
+[[../blob/master/assets/HeroComponentExpanded.png|alt=Hero Component Expanded]]
 
 ## Usage
 The Hero Component is natively included in the [[Top Nav]] component, but can also be used independently if so desired. 
