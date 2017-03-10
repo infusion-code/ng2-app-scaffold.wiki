@@ -16,7 +16,7 @@
   3. CurrentNav
   4. Footer
   5. GlobalCss
-  6. Hero
+  6. [[Hero|Hero Component]]
   7. NotificationBadge
   8. SubcriptionBadge
   9. TopMenu
@@ -25,7 +25,7 @@
   1. BreadcrumbService
   2. ConfigService
   3. CurrentNavService
-  4. HeroService
+  4. [[HeroService|Hero Service]]
   5. NotificationsService
   6. SubscriptionsService
 
