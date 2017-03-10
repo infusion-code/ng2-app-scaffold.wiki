@@ -34,11 +34,21 @@ You can construct a new Hero model instance using the its constructor:
 The following example implements a simple ng2 component using the Hero model to display the users name and email:
 
 ```
-    let u:Hero = new Hero(
-            'tschueler',
-            'Thor Schueler',
-            'tschueler@infusion.com',
-            'https://media.licdn.com/media/AAEAAQAAAAAAAAT-AAAAJDdiZTQ3OTI3LTMzM2YtNDYzZi1iMzUxLTc5ZTY3NTY0OTFhNg.jpg',
-            'https://www.linkedin.com/in/thorschueler/'
+    @Component({
+        selector: 'app',
+        template: `
+        
+        `
+    })
+    export class User{
+        hero:Hero;
+        constructor(){
+            this.hero = new Hero(
+                'tschueler',
+                'Thor Schueler',
+                'tschueler@infusion.com',
+                'https://media.licdn.com/media/AAEAAQAAAAAAAAT-AAAAJDdiZTQ3OTI3LTMzM2YtNDYzZi1iMzUxLTc5ZTY3NTY0OTFhNg.jpg',
+                'https://www.linkedin.com/in/thorschueler/'
         );
+    }  
 ```
