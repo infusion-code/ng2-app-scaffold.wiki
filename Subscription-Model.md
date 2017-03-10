@@ -34,30 +34,30 @@ You can construct a new Subscription model instance using its constructor:
 The following example implements a simple ng2 component using the Subscription model to display a information about a subscription:
 
 ```
-    import { Component } from '@angular/core';
-    import { Subscription } from 'ng2-app-scaffold';
-    @Component({
-        selector: 'subscription',
-        template: `
-           <div class="subscription">
-              <a *ngIf="s.Detail == null || s.Detail == ''">
-                 <li class="list-group-item">
-                    <span class="badge {{s.BadgeClass}}">{{s.Count}}</span> <i class="fa {{s.FAIcon}} icon"></i> {{s.Label}}
-                 </li>
-              </a>
-              <a *ngIf="s.Detail != null && s.Detail != ''" [routerLink]=[s.Detail]>
-                 <li class="list-group-item">
-                    <span class="badge {{s.BadgeClass}}">{{s.Count}}</span> <i class="fa {{s.FAIcon}} icon"></i> {{s.Label}}
-                 </li>
-              </a>
-           </div>
-        `
-    })
-    export class User{
-        s:Subscription;
-        constructor(){
-            this.s= new Subscription(
-                'New Tasks', 5, "fa-check", "taskNotification", "/home");  
-);
+import { Component } from '@angular/core';
+import { Subscription } from 'ng2-app-scaffold';
+@Component({
+    selector: 'subscription',
+    template: `
+       <div class="subscription">
+          <a *ngIf="s.Detail == null || s.Detail == ''">
+             <li class="list-group-item">
+                <span class="badge {{s.BadgeClass}}">{{s.Count}}</span> <i class="fa {{s.FAIcon}} icon"></i> {{s.Label}}
+             </li>
+          </a>
+          <a *ngIf="s.Detail != null && s.Detail != ''" [routerLink]=[s.Detail]>
+             <li class="list-group-item">
+                <span class="badge {{s.BadgeClass}}">{{s.Count}}</span> <i class="fa {{s.FAIcon}} icon"></i> {{s.Label}}
+             </li>
+          </a>
+       </div>
+    `
+})
+export class User{
+    s:Subscription;
+    constructor(){
+        this.s= new Subscription(
+            'New Tasks', 5, "fa-check", "taskNotification", "/home");  
     }  
+}
 ```
