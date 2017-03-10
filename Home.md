@@ -5,10 +5,10 @@
 2. [[Dependencies|package-dependencies]]
 
 3. Models
-  1. [[Hero|hero.model]]
-  2. [[Message|message.model]]
-  3. [[NavNode|navnode.model]]
-  4. [[Subscription|subscription.model]]
+  1. [[Hero|hero-model]]
+  2. [[Message|message-model]]
+  3. [[NavNode|navnode-model]]
+  4. [[Subscription|subscription-model]]
 
 4. Components
   1. App
