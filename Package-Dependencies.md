@@ -1,5 +1,3 @@
-## Package Dependencies
-
 ng2-app-scaffolds depends on the following:
 
 ```
