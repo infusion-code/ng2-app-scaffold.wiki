@@ -2,7 +2,7 @@
 
 1. [[Installation|installation]]
 
-2. [[Dependencies|dependencies]]
+2. [[Dependencies|package-dependencies]]
 
 3. Models
   1. [[Hero|hero.model]]
