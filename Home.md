@@ -30,7 +30,7 @@
   6. SubscriptionsService
 
 6. Use and Configuration
-  1. Inject your own service implementations
+  1. [[Inject your own service implementations|Service Implementation]]
   2. Theming
   3. Turning individual functionality on or off
 
