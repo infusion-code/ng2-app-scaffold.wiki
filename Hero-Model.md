@@ -34,26 +34,27 @@ You can construct a new Hero model instance using its constructor:
 The following example implements a simple ng2 component using the Hero model to display the user's name and email:
 
 ```
-    import { Component } from '@angular/core';
-    import { Hero } from 'ng2-app-scaffold';
-    @Component({
-        selector: 'app',
-        template: `
-           <div class="user">
-               <div><span class="label">Name: </span>{{hero.Name}}</div>
-               <div><span class="label">Name: </span>{{hero.Email}}</div>
-           </div>
-        `
-    })
-    export class User{
-        hero:Hero;
-        constructor(){
-            this.hero = new Hero(
-                'tschueler',
-                'Thor Schueler',
-                'tschueler@infusion.com',
-                'https://media.licdn.com/media/AAEAAQAAAAAAAAT-AAAAJDdiZTQ3OTI3LTMzM2YtNDYzZi1iMzUxLTc5ZTY3NTY0OTFhNg.jpg',
-                'https://www.linkedin.com/in/thorschueler/'
-        );
-    }  
+import { Component } from '@angular/core';
+import { Hero } from 'ng2-app-scaffold';
+@Component({
+    selector: 'hero',
+    template: `
+       <div class="user">
+           <div><span class="label">Name: </span>{{hero.Name}}</div>
+           <div><span class="label">Name: </span>{{hero.Email}}</div>
+       </div>
+    `
+})
+export class User{
+    hero:Hero;
+    constructor(){
+        this.hero = new Hero(
+            'tschueler',
+            'Thor Schueler',
+            'tschueler@infusion.com',
+            'https://media.licdn.com/media/AAEAAQAAAAAAAAT-AAAAJDdiZTQ3OTI3LTMzM2YtNDYzZi1iMzUxLTc5ZTY3NTY0OTFhNg.jpg',
+            'https://www.linkedin.com/in/thorschueler/'
+       );
+  }
+}  
 ```
