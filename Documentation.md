@@ -1,14 +1,14 @@
 ## Table of Contents
 
-1. Installation
+1. [[Installation|installation]]
 
-2. Dependencies
+2. [[Dependencies|dependencies]]
 
 3. Models
-  1. Hero
-  2. Message
-  3. NavNode
-  4. Subscription
+  1. [[Hero|hero.model]]
+  2. [[Message|message.model]]
+  3. [[NavNode|navnode.model]]
+  4. [[Subscription|subscription.model]]
 
 4. Components
   1. App
