@@ -34,19 +34,20 @@ You can construct a new Message model instance using its constructor:
 The following example implements a simple ng2 component using the Message model to display a message:
 
 ```
-    import { Component } from '@angular/core';
-    import { Message } from 'ng2-app-scaffold';
-    @Component({
-        selector: 'message',
-        template: `
-           <div class="message"></div>
-        `
-    })
-    export class User{
-        message:Message;
-        constructor(){
-            this.message = new Message(
-                'This is important',
-                new Date());
-    }  
+import { Component } from '@angular/core';
+import { Message } from 'ng2-app-scaffold';
+@Component({
+    selector: 'message',
+    template: `
+       <div class="message"></div>
+    `
+})
+export class User{
+    message:Message;
+    constructor(){
+        this.message = new Message(
+            'This is important',
+            new Date());
+    }
+}  
 ```
