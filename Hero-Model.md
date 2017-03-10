@@ -15,7 +15,12 @@ The Hero model is a POCO has the following properties:
 You can construct a new Hero model instance using the its constructor:
 
 ```
-    constructor(id: string, name: string, email: string, picture: string, profile: string)
+    constructor(
+         id: string, 
+         name: string, 
+         email: string, 
+         picture: string, 
+         profile: string)
 ```
 **Parameters**:
 * id - String containing the user's login id
