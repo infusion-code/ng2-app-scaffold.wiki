@@ -33,7 +33,7 @@ export class MyHeroService extends HeroService{
       if (this._hero) return;
 
       //
-      // add payload to get user info from backend system.
+      // add payload to get user info from back-end system.
       //
       this._hero = new Hero(...);
 
@@ -45,7 +45,7 @@ export class MyHeroService extends HeroService{
       return new Promise<string>((resolve, reject) => {
           let success: boolean = true;
           // 
-          // implement payloadto facilitate logout
+          // implement payload to facilitate logout
           //
           if (success) {
              resolve("You have been successfully logged out..");
