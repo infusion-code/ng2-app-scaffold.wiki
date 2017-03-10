@@ -26,12 +26,12 @@ You can construct a new Hero model instance using the its constructor:
 * id - String containing the user's login id
 * name - String containing the user's full name
 * email - String containing the user's email address
-* picture - String containing a url to the user's pricture
+* picture - String containing a url to the user's picture
 * profile - String containing a url to the user's profile page 
 
 ## Example
 
-The following example implements a simple ng2 component using the Hero model to display the users name and email:
+The following example implements a simple ng2 component using the Hero model to display the user's name and email:
 
 ```
     import { Component } from '@angular/core';
