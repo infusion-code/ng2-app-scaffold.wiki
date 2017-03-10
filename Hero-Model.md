@@ -2,7 +2,7 @@ The Hero model implements the model for the [[Hero Component]]. An instance of t
 
 ## Properties
 
-The Hero model is a POCO has the following properties:
+The Hero model is a POCO with the following properties:
 
 * **Name** - Gets the display name of the current user
 * **Picture** - Gets the url for the user's picture
@@ -12,7 +12,7 @@ The Hero model is a POCO has the following properties:
 
 ## Constructor
 
-You can construct a new Hero model instance using the its constructor:
+You can construct a new Hero model instance using its constructor:
 
 ```
     constructor(
