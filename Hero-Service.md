@@ -72,8 +72,13 @@ Once you have created your Hero Service implementation, you can inject it during
     imports: [...],
     providers: [
         {
-            provide: HeroService, deps: [], useFactory: () => { return new MyHeroService(); }
+            provide: HeroService, deps: [], useFactory: HeroProviderFactory }
         }
     ] 
 })
+
+export function HeroProviderFactory(...){
+    return new MyHeroService();
+}
 ```
+> Note: The provider factory was moved into an exported method to accomodate Angular 4 requirements to no have lambda functions in the provider loading. 
